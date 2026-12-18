@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Om Sambhaji Patil - Resume</title>
+
+<style>
+:root {
+  --navy: #14243b;
+  --blue: #2864a8;
+  --text: #263445;
+  --muted: #64748b;
+  --line: #dbe3ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #eef2f7;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.toolbar {
+  max-width: 850px;
+  margin: 0 auto 15px;
+  text-align: right;
+}
+
+button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.resume {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 45px 50px;
+  box-shadow: 0 10px 30px #0001;
+}
+
+header {
+  border-bottom: 3px solid var(--blue);
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  color: var(--navy);
+  margin: 0;
+  font-size: 32px;
+}
+
+.headline {
+  color: var(--blue);
+  font-size: 17px;
+  font-weight: bold;
+  margin: 5px 0 12px;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+section {
+  margin: 20px 0;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.item {
+  margin-bottom: 12px;
+}
+
+.item-title {
+  font-weight: bold;
+  font-size: 13.5px;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 3px 0 5px;
+}
+
+ul {
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 8px 12px;
+  font-size: 13px;
+}
+
+.skills strong {
+  color: var(--navy);
+}
+
+.placeholder {
+  color: #7c8796;
+  font-style: italic;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .toolbar {
+    display: none;
+  }
+
+  .resume {
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
+@media(max-width:600px) {
+  .resume {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="toolbar">
+  <button onclick="window.print()">
+    Print / Save as PDF
+  </button>
+</div>
+
+<main class="resume">
+
+<header>
+  <h1>Om Sambhaji Patil</h1>
+
+  <div class="headline">
+    Aspiring AI / Machine Learning Engineer
+  </div>
+
+  <div class="contact">
+    <span>Maharashtra, India</span>
+    <span>Phone: Add phone number</span>
+    <span>Email: Add email address</span>
+    <span>GitHub: Add profile link</span>
+    <span>LinkedIn: Add profile link</span>
+  </div>
+</header>
+
+<section>
+  <h2>Professional Summary</h2>
+  <p>
+    Engineering student focused on building a career in
+    Artificial Intelligence and Machine Learning.
+    Developing foundational skills in programming,
+    problem-solving, data analysis, and machine learning.
+    Interested in creating practical technology solutions
+    and learning modern technologies.
+  </p>
+</section>
+
+<section>
+  <h2>Education</h2>
+
+  <div class="item">
+    <div class="item-title">
+      Bachelor of Technology (B.Tech)
+    </div>
+
+    <div class="sub">
+      D. Y. Patil University, Ambi, Maharashtra
+    </div>
+
+    <p><strong>Graduation:</strong> 2027</p>
+    <p><strong>CGPA:</strong> 8.37 (Confirm/update)</p>
+    <p><strong>Branch:</strong>
+      <span class="placeholder">
+        Add your exact engineering branch
+      </span>
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+
+  <div class="skills">
+    <strong>Programming</strong>
+    <span>Python, C</span>
+
+    <strong>Core Concepts</strong>
+    <span>OOP, Data Structures, Problem Solving</span>
+
+    <strong>AI / ML</strong>
+    <span>Machine Learning Fundamentals, Data Analysis</span>
+
+    <strong>Tools</strong>
+    <span>Git, GitHub, VS Code</span>
+
+    <strong>Web Development</strong>
+    <span>HTML, CSS</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="item">
+    <div class="item-title">
+      Project 1 - Add Project Title
+    </div>
+
+    <div class="sub">
+      Technologies: Add tools and languages
+    </div>
+
+    <ul>
+      <li>Describe the problem your project solves.</li>
+      <li>Add important features and project results.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-title">
+      Project 2 - Add Project Title
+    </div>
+
+    <div class="sub">
+      Technologies: Add tools and languages
+    </div>
+
+    <ul>
+      <li>Describe your contribution and implementation.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications & Training</h2>
+
+  <ul>
+    <li>Add certification name and issuing organization.</li>
+    <li>Add workshop or training details.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Achievements & Activities</h2>
+
+  <ul>
+    <li>Add academic achievements and activities.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Career Interests</h2>
+
+  <p>
+    Artificial Intelligence, Machine Learning,
+    Data Science, Software Engineering,
+    and Applied Technology.
+  </p>
+</section>
+
+<footer>
+  Om Sambhaji Patil | Resume
+</footer>
+
+</main>
+</body>
+</html>
