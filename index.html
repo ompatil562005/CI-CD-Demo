@@ -56,7 +56,31 @@ header {
   padding-bottom: 18px;
   margin-bottom: 22px;
 }
+/* Header with profile image */
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
 
+.header-content {
+  flex: 1;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 140px;
+  flex-shrink: 0;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--navy);
+}
 h1 {
   color: var(--navy);
   margin: 0;
@@ -211,6 +235,10 @@ footer {
     <span>Email: Add email address</span>
     <span>GitHub: Add profile link</span>
     <span>LinkedIn: Add profile link</span>
+  </div>
+  
+  <div class="profile-photo">
+    <img src="profile.jpg" alt="Profile Photo">
   </div>
 </header>
 
